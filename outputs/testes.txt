@@ -1,0 +1,13 @@
+test_comparacao_controlada (test_cenarios.Cenarios.test_comparacao_controlada) ... ok
+test_modo_invalido (test_cenarios.Cenarios.test_modo_invalido) ... ok
+test_sem_rota (test_cenarios.Cenarios.test_sem_rota) ... ok
+test_zonas_do_cenario (test_cenarios.Cenarios.test_zonas_do_cenario) ... ok
+test_cobertura (test_rotas.Teste.test_cobertura) ... ok
+test_otimo (test_rotas.Teste.test_otimo) ... ok
+test_restricoes (test_rotas.Teste.test_restricoes) ... ok
+test_ruas (test_rotas.Teste.test_ruas) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.019s
+
+OK
